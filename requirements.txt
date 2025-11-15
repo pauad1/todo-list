@@ -1,0 +1,2 @@
+# Python Standard Library only - no external dependencies required
+# All tests use unittest which is included in Python standard library
